@@ -285,7 +285,7 @@ const AdventureFooter: React.FC = () => {
                 © 2025 Adventure. All rights reserved.
               </p>
               <p className="text-center sm:text-right">
-                Designed by Gihantha Deshabi. At SyncosSolutions.
+                Designed and Developed by Gihantha Deshabi. 
               </p>
             </div>
           </div>
